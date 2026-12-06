@@ -4,7 +4,7 @@ NAMA : ALVINA NURIYATUL AINI
 
 NIM  : 25030630110
 
-
+{raw}
 # EMT untuk Perhitungan Aljabar
 
 Pada notebook ini Anda belajar menggunakan EMT untuk melakukan
@@ -4634,4 +4634,4 @@ Penjelasan grafik: Kurva berbentuk huruf V dengan titik terendah (-3, -2). Garis
 mendatar y = 8 memotong kurva di x = -13 dan x = 7. Kedua absis ini adalah solusi
 persamaan |x + 3| - 2 = 8.
 
-
+{end raw}
